@@ -1,0 +1,33 @@
+name: Neue Aufgabe
+description: Aufgabe für den Techniker anlegen
+title: "[Aufgabe] "
+body:
+  - type: dropdown
+    id: art
+    attributes:
+      label: Art
+      options: [Reparatur, Wartung, Bestellung, Aufbau / Messplatz, Sonstiges]
+    validations:
+      required: true
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: Beschreibung
+      description: Was soll gemacht werden? Gerät, Ort, Ansprechperson.
+    validations:
+      required: true
+  - type: dropdown
+    id: prio
+    attributes:
+      label: Priorität
+      options: [mittel, hoch, niedrig]
+  - type: input
+    id: aufwand
+    attributes:
+      label: Geschätzter Aufwand (Stunden)
+      placeholder: "z. B. 2"
+  - type: input
+    id: faellig
+    attributes:
+      label: Fällig bis
+      placeholder: "TT.MM.JJJJ"
